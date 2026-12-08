@@ -1,1 +1,0 @@
-write-path check from Instinct - safe to delete
